@@ -1,0 +1,7 @@
+{
+  "appId": "com.falabella.warehousesim",
+  "appName": "Warehouse Simulator 3D",
+  "webDir": "www",
+  "backgroundColor": "#0c1319",
+  "android": { "allowMixedContent": false }
+}
